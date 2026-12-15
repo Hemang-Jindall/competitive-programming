@@ -1,3 +1,5 @@
+#brute force
+
 t = int(input())
 
 for _ in range(t):
@@ -9,13 +11,17 @@ for _ in range(t):
 
     count = 0
 
-    for i in range(n):
-        while i+1 > k:
-            for j in range(n):
-                sum += arr[j]
-            if sum % k == 0:
-                count+=1
+    length = 0
 
+    for i in range(n):
+        for j in range(i,n):
+            sum += arr[j]
+            length+=1
+            if length>k:
+                if sum % k == 0:
+                    count+=1
+        sum = 0
+        length = 0
     print(count)
 
-#time limit exceeded on test 1
+# need to get it down from the O(n^2)
