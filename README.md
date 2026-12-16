@@ -15,11 +15,26 @@ This repository contains my solutions, problem-solving approaches, notes, and le
 
 ```text
 Competitive-Programming/
-├── Codeforces/       # Codeforces problem solutions
-├── LeetCode/         # LeetCode problem solutions
-├── Concepts/         # Notes on algorithms and data structures
-└── Journal/          # Progress, reflections, and learnings
+├── README.md
+├── log.md              # one row per problem: result, hint level, error code, pattern
+├── checklist.md        # pre-submit checklist (built from my own recurring bugs)
+├── template.py         # starting template for every solution
+├── Codeforces/
+│   ├── Rounds/         # live rounds: <round>_<div>/<letter>.py
+│   └── Problemset/     # practice solves: <contestId><letter>.py
+├── LeetCode/
+│   ├── problems/       # <NNNN>.py by problem number
+│   └── Weekly/         # Weekly/<contest>/q<k>.py
+├── Concepts/           # Notes and from-scratch implementations
+└── Journal/            # Progress, reflections, and learnings
 ```
+
+## Conventions
+
+- **Files:** the first attempt has no suffix (`B.py`), later attempts use `_2`, `_3` (`B_2.py`). A cold redo is a new attempt.
+- **Notes:** one note per problem that needed work, named `<letter>_notes.md` or `<id>_notes.md`, next to the solution.
+- **Log:** every problem I attempt gets a row in [`log.md`](./log.md), including ones I did not solve.
+- **Commits:** one per problem, as `CF <id>: <one-line idea> (hint N)`.
 
 ## Goals
 

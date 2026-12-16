@@ -5,12 +5,13 @@ Dove into python dictionaries a little more, from what I understood, dicts are k
 For example,
 
 ```
-dict = {"name": "Hemang", "age": 20}dict["name"]  # returns the value, "Hemang"dict["height"] = 180  # adds to dictdict.get("name", 0)  # lets us check if key is present
+dict = {"name": "Hemang", "age": 20}
+dict["name"]  # returns the value, "Hemang"
+dict["height"] = 180  # adds to dict
+dict.get("name", 0)  # lets us check if key is present
 ```
 
 - `.values()` gives values
-    
 - `.keys()` gives keys
-    
 - `.items()` gives both
 
